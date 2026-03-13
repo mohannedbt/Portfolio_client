@@ -40,10 +40,11 @@
     .navbar {
         position: fixed;
         top: 0;
-        width: 90%;
+        width: 100%;
         padding: 20px 5%;
         display: flex;
-        justify-content: space-between;
+        justify-content: space-around;
+        gap: 50%;
         align-items: center;
         background: rgba(6, 9, 19, 0.8);
         backdrop-filter: blur(12px);
@@ -538,6 +539,9 @@
     .pricing-button {
         padding: 12px;
         border-radius: 8px;
+        display: block; /* Important for <a> tags */
+    text-align: center;
+    text-decoration: none; /* Removes the underline */
         border: none;
         font-weight: 700;
         cursor: pointer;
@@ -546,6 +550,7 @@
         color: white;
     }
     .pricing-button:hover { opacity: 0.9; transform: translateY(-2px); }
+    
 </style>
 
 <div class="pricing-container" id="pricing-container">
@@ -561,7 +566,9 @@
             <div class="pricing-feature"><span class="feature-checkmark">✓</span> 1 Version Included</div>
             <div class="pricing-feature"><span class="feature-checkmark">✓</span> Professional Branding</div>
         </div>
-        <button class="pricing-button">Choose Basic</button>
+       <div class="pricing-card">
+        <a href="#contact" class="pricing-button">Choose Basic</a>
+    </div>
     </div>
 
     <div class="pricing-card featured">
@@ -575,7 +582,9 @@
             <div class="pricing-feature"><span class="feature-checkmark">✓</span> Script + Voiceover</div>
             <div class="pricing-feature"><span class="feature-checkmark">✓</span> Live-model Included</div>
         </div>
-        <button class="pricing-button">Get Started</button>
+        <div class="pricing-card">
+        <a href="#contact" class="pricing-button">Choose standard</a>
+    </div>
     </div>
 
     <div class="pricing-card">
@@ -589,7 +598,9 @@
             <div class="pricing-feature"><span class="feature-checkmark">✓</span> Priority Script Writing</div>
             <div class="pricing-feature"><span class="feature-checkmark">✓</span> Full Team Support</div>
         </div>
-        <button class="pricing-button">Choose Premium</button>
+        <div class="pricing-card">
+        <a href="#contact" class="pricing-button">Choose Premium</a>
+    </div>
     </div>
 </div><div id="copy-toast" style="position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(100px); background: #333; color: white; padding: 12px 24px; border-radius: 50px; font-weight: 600; box-shadow: 0 10px 30px rgba(0,0,0,0.3); transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); z-index: 9999; display: flex; align-items: center; gap: 10px; border: 1px solid rgba(255,255,255,0.1);">
     <span style="background: #2ed573; border-radius: 50%; width: 20px; height: 20px; display: flex; align-items: center; justify-content: center; font-size: 12px;">✓</span>
