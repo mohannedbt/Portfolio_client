@@ -1,0 +1,27 @@
+## [Visual Studio]
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+
+## [Core]
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## [ASP.NET Core]
+appsettings.Development.json
+wwwroot/lib/
+# (Optional: Only ignore wwwroot/lib if you use LibMan or NPM to restore them)
+
+## [User-specific files]
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## [Publish output]
+publish/
